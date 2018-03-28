@@ -7,8 +7,7 @@ L’utilisation des modules Groves, nécessite l’utilisation du shield GrovePi
 
 ![](http://ethernety.free.fr/extension4scratch/images/GrovePi+%20couleur%20code.png)
 
-Pour utiliser le shield GrovePi+ dans le programme, il faut ajouter un bloc X0 pour établir la connexion avec le Raspberry Pi et un bloc X1 pour initialiser la carte GrovePi+.
-
+Pour utiliser le shield GrovePi+ dans le programme, il faut ajouter un bloc X0 pour établir la connexion avec le Raspberry Pi et un bloc X1 pour initialiser la carte GrovePi+.<br />
 **_La carte GrovePi+ ne nécessite pas d’option._**
 
 ![](http://ethernety.free.fr/extension4scratch/images/X0%20Init.png)
